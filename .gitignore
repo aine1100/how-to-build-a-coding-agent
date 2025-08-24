@@ -19,3 +19,5 @@ read_verbose
 
 # demo files
 fizzbuzz.js
+config.bat
+node_modules
